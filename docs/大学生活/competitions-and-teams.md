@@ -10,6 +10,7 @@ hide:
 ## 团队
 - [Robocon](topics/competitions/robocon.md)
 - [FOCUS](topics/competitions/focus.md)
+- [HRT](topics/competitions/hrt.md)
 - [STAR](topics/competitions/star.md)
 - [VEX](topics/competitions/vex.md)
 - [ONE](topics/competitions/one.md)
