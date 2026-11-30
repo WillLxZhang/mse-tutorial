@@ -123,12 +123,6 @@ HUST HRT 成立于2025年5月，由本科生发起，核心成员主要来自机
 
 ## 想进一步了解或加入
 
-## 如何入手呢一个项目？
-
-<div class="article-box" markdown="1">
-
-刚接触机器人时，可以先尝试从一个小任务开始理解整机
-</div>
 
 <div class="article-box" markdown="1">
 
