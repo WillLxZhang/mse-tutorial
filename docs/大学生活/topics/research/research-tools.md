@@ -11,8 +11,7 @@ hide:
 > 推荐大家先读 [AI 与 Vibe Coding](vibe-coding.md)，建立对 AI的基本认知。
 
 
-**目录：**
-[TOC]
+<nav class="article-toc" aria-label="目录"></nav>
 
 ## 魔法
 

@@ -7,6 +7,8 @@ hide:
 
 > [专业方向](../../majors-and-directions.md)
 
+<nav class="article-toc" aria-label="目录"></nav>
+
 <div class="article-box" markdown="1">
 
 具身智能是这几年最火的方向之一。身在机械，大家也或多或少会从机器人瞥见这个领域的一二。

@@ -7,6 +7,8 @@ hide:
 
 > [科研](../../research.md)
 
+<nav class="article-toc" aria-label="目录"></nav>
+
 ## **如何成为 AI 专家？**
 
 ## 写在前面
