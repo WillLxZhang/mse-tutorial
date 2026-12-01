@@ -136,6 +136,8 @@ Embodied Intelligence（具身智能）
 
 上面这么多内容，任何人来看都是一头雾水，我们作为初学者，可以重点关注以下方向：
 
+</div>
+
 ### **感知**
 
 <div class="article-box" markdown="1">
