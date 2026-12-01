@@ -43,7 +43,9 @@ nav:
       - 小茗同学：清华 @清深: "baoyan/xiaoming-sigs.md"
       - LLL：上交 PhD @机动学院工业工程: "baoyan/lll-sjtu-phd-industrial-engineering.md"
   - 考研: 考研/index.md
-  - 留学: 留学/index.md
+  - 留学:
+      - 留学板块: 留学/index.md
+      - 叶博文：中德班交换手记（亚琛工业大学）: 留学/ye-bowen-rwth-aachen.md
   - 关于: about.md
   - 投稿: contribute.md
   - 留言: feedback.md
