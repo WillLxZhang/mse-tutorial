@@ -3,15 +3,19 @@ hide:
   - toc
 ---
 
+
 # AI 与 Vibe Coding { .section-page-title }
 
 > [科研](../../research.md)
 
-<nav class="article-toc" aria-label="目录"></nav>
 
 ## **如何成为 AI 专家？**
 
-## 写在前面
+
+<nav class="article-toc" aria-label="目录"></nav>
+
+
+## 写在前面 
 
 <div class="article-box" markdown="1">
 
@@ -328,7 +332,7 @@ Agent 可以从零生成 MJCF 模型、Python 控制代码和绘图程序，也�
 
 </div>
 
-### **1. 必须学会使用 Coding Agent**
+### **1. 必须学会使用 Coding Agent** { .no-toc }
 
 <div class="article-box" markdown="1">
 
@@ -344,7 +348,7 @@ Agent 可以从零生成 MJCF 模型、Python 控制代码和绘图程序，也�
 
 </div>
 
-### **2. 至少看得懂一点代码 / 对你要解决的问题有一个基本的理解**
+### **2. 至少看得懂一点代码 / 对你要解决的问题有一个基本的理解** { .no-toc }
 
 <div class="article-box" markdown="1">
 
@@ -367,7 +371,7 @@ Vibe Coding 不需要你是计算机大神，但最好也别对编程一窍不�
 
 </div>
 
-### **3. 自然语言驱动的任务，语言表达能力很重重要（Prompt 是一门艺术）**
+### **3. 自然语言驱动的任务，语言表达能力很重重要（Prompt 是一门艺术）** { .no-toc }
 
 <div class="article-box" markdown="1">
 
@@ -384,7 +388,7 @@ Vibe Coding 不需要你是计算机大神，但最好也别对编程一窍不�
 </div>
 
 
-### **4. 流程很重要，别让 AI 一上来就乱写**
+### **4. 流程很重要，别让 AI 一上来就乱写**  { .no-toc }
 
 <div class="article-box" markdown="1">
 
@@ -396,7 +400,7 @@ Vibe Coding 不需要你是计算机大神，但最好也别对编程一窍不�
 
 </div>
 
-### **5. 学会验收结果**
+### **5. 学会验收结果** { .no-toc }
 
 <div class="article-box" markdown="1">
 
@@ -434,7 +438,7 @@ AI时代，我们不需要大量的力工劳动和记忆性学习了。但我们
 >我们整理了一些常见术语，推荐大家读一读，也可以带着问题继续问 AI。
 
 
-### **1. 对话与内容输出**
+### **1. 对话与内容输出** { .no-toc }
 
 <div class="article-box" markdown="1">
 
@@ -463,7 +467,7 @@ AI时代，我们不需要大量的力工劳动和记忆性学习了。但我们
 
 </div>
 
-### **2. 工具调用相关**
+### **2. 工具调用相关** { .no-toc }
 
 <div class="article-box" markdown="1">
 
@@ -478,7 +482,7 @@ AI时代，我们不需要大量的力工劳动和记忆性学习了。但我们
 
 >这之后的部分就有些技术了，感兴趣再多多了解
 
-### **3. 模型怎样学习和使用知识**
+### **3. 模型怎样学习和使用知识** { .no-toc }
 
 
 
@@ -494,7 +498,7 @@ AI时代，我们不需要大量的力工劳动和记忆性学习了。但我们
 
 </div>
 
-### **4. AI 相关常见的硬件与软件**
+### **4. AI 相关常见的硬件与软件** { .no-toc }
 
 <div class="article-box" markdown="1">
 
@@ -505,7 +509,7 @@ AI时代，我们不需要大量的力工劳动和记忆性学习了。但我们
 
 </div>
 
-### **5. 视觉识别&机器人**
+### **5. 视觉识别&机器人** { .no-toc }
 
 >此部分可跳转 [具身智能](../majors/embodied-ai.md) 以详细了解
 
