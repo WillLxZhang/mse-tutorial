@@ -9,7 +9,7 @@ hide:
 > [科研](../../research.md)
 
 
-## **如何成为 AI 专家？**
+## **如何成为 AI 专家？** { .no-toc }
 
 
 <nav class="article-toc" aria-label="目录"></nav>

@@ -13,6 +13,8 @@ document$.subscribe(() => {
   const levels = [{ level: 2, list: root }];
 
   headings.forEach((heading) => {
+    if (heading.classList.contains("no-toc")) return;
+
     const level = Number(heading.tagName.slice(1));
     while (levels.length > 1 && levels[levels.length - 1].level > level) {
       levels.pop();
