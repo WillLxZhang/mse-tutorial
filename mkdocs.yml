@@ -26,7 +26,7 @@ extra_css:
 
 extra_javascript:
   - assets/javascripts/mathjax.js
-  - assets/javascripts/article-toc.js
+  - assets/javascripts/article-toc.js?v=20261201-1
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 
 nav:
