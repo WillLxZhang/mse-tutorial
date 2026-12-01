@@ -7,8 +7,8 @@ hide:
 
 > [科研](../../research.md)
 
->写在前面：科研工具并不仅限于科研，凡是可以提高我们的学习工作效率、帮助我们完成任务的工具，都可以在这一节被找到  
-> 推荐大家先读 [AI 与 Vibe Coding](vibe-coding.md)，建立对 AI的基本认知。
+>写在前面：科研工具并不仅限于科研，凡是可以提高我们的学习工作效率、帮助我们完成任务的工具，都可以在这一节被找到。  
+> 推荐大家先读 [AI 与 Vibe Coding](vibe-coding.md)，建立对 AI 的基本认知。
 
 
 <nav class="article-toc" aria-label="目录"></nav>
