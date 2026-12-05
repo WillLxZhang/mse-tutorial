@@ -9,4 +9,5 @@ hide:
 
 ## 2023 级（27 fall） { .section-subtitle }
 
+- [Stvn_：新加坡国立大学 3+1+1 项目 MSc @ME/Robotics](stvn-nus-311.md)
 - [叶博文：中德班交换手记（亚琛工业大学）](ye-bowen-rwth-aachen.md)
