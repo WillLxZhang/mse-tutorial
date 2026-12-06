@@ -156,14 +156,14 @@ Windows 的 PowerShell 和 VS Code 内置终端都可以用来输入命令。
 - 需要注意，可能会遇到模型降智，中转商跑路、赚黑钱（挂羊头卖狗肉，说是 6 Astra，实际上给你路由到 terra ）和服务不稳定（经常重连）等问题。
 - 注：第三方平台价格经常变动，想找实时最低价可以直接去模型聚合站上查一圈，常用模型聚合平台、中转厂商：
   
-| 平台 | 好在哪 | 官网传送门 |
-| --- | --- | --- |
-| 硅基流动 | 国内开发者最常用，微信/支付宝充值方便，开源模型全 | https://siliconflow.cn/ |
-| 阿里云百炼 | 大厂稳定，新用户和部分模型经常送免费额度 | https://bailian.console.aliyun.com/ |
-| 腾讯云 TokenHub | 支持官方直供和第三方部署，按需切换 | https://cloud.tencent.com/product/tokenhub |
-| 火山引擎方舟 | 字节旗下的平台，稳定性好，经常搞活动送券 | https://www.volcengine.com/product/ark |
-| OpenRouter | 海外最大的模型聚合站，各家价格和速度一目了然，方便比价 | https://openrouter.ai/ |
-| DeepInfra | 价格经常打骨折，适合需要大量跑代码的场景 | https://deepinfra.com/ |
+| 平台 | 好在哪 |
+| --- | --- |
+| [硅基流动](https://siliconflow.cn/) | 国内开发者最常用，微信/支付宝充值方便，开源模型全 |
+| [阿里云百炼](https://bailian.console.aliyun.com/) | 大厂稳定，新用户和部分模型经常送免费额度 |
+| [腾讯云 TokenHub](https://cloud.tencent.com/product/tokenhub) | 支持官方直供和第三方部署，按需切换 |
+| [火山引擎方舟](https://www.volcengine.com/product/ark) | 字节旗下的平台，稳定性好，经常搞活动送券 |
+| [OpenRouter](https://openrouter.ai/) | 海外最大的模型聚合站，各家价格和速度一目了然，方便比价 |
+| [DeepInfra](https://deepinfra.com/) | 价格经常打骨折，适合需要大量跑代码的场景 |
 
 </div>
 
