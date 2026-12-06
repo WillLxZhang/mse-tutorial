@@ -11,3 +11,4 @@ hide:
 - [科研工具](topics/research/research-tools.md)
 - [科研实习](topics/research/research-internship.md)
 - [科研技能](topics/research/research-skills.md)
+- [营销自己](topics/research/self-presentation.md)
