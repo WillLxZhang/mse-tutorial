@@ -66,8 +66,10 @@ Google E-mail 几乎能直接注册国外所有平台的账号，是一个很方
 <div class="article-box" markdown="1">
 
 #### **CLI （Command Line Interface）， 命令行接口**
-在终端里输入命令，让电脑执行操作，比如切换文件夹、运行 Python 脚本、安装软件包，也可以启动 Codex 和 Claude Code 这样的 Agent ，然后就直接在终端里与模型对话。  
-Windows 的 PowerShell 和 VS Code 内置终端都可以用来输入命令。
+
+CLI 是一种通过输入文字命令来操作程序的方式。**终端**则是我们输入命令、查看程序输出的窗口；打开终端后，通常会运行 PowerShell 这样的命令行程序，接收并执行我们输入的命令。
+
+比如在终端里输入命令，可以切换文件夹、运行 Python 脚本、安装软件包，也可以启动 Codex 和 Claude Code 这样的 Agent，然后直接在终端里与模型对话。Windows 的 PowerShell 窗口和 VS Code 内置终端都可以用来输入命令。
 
 例如：在终端输入 `codex` 并完成登录后，就可以在出现的输入框里发送任务，例如输入“你好”开始对话。
 
