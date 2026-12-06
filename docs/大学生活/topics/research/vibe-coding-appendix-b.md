@@ -87,7 +87,10 @@ hide:
     - <https://github.com/datawhalechina/Agent-Learning-Hub>
     - <https://github.com/shareAI-lab/learn-claude-code>
 - 深度学习与机器学习：
-    - <https://www.bilibili.com/video/BV16jyuBBEom>
-    - <https://www.bilibili.com/video/BV1if4y147hS/>
+    - <https://www.bilibili.com/video/BV16jyuBBEom> 
+    - <https://www.bilibili.com/video/BV1if4y147hS/>   
+- cs336——大模型是怎样炼成的：  
+  - 官方英文版：https://cs336.stanford.edu/spring2025/  
+  - 更推荐中文版：https://datawhalechina.github.io/diy-llm/  
 
 </div>
