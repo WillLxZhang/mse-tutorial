@@ -76,7 +76,7 @@ CLI 是一种通过输入文字命令来操作程序的方式。**终端**则是
 ![Codex CLI 启动与对话示意图](../../../assets/images/research-tools/codex-cli.webp)
 
 
-#### **IDE** 
+#### **IDE（Integrated Development Environment），集成开发环境**
 集成开发环境，可以理解为一个用来写代码的可视化软件。可以用来进行文件阅读（.py / .c / .json / .txt / .md / .pdf 等格式均可）、编辑代码、跑程序、打断点调试。
 一般会内置数不清的插件，这里面很实用的有：利用 Git 管理代码并与 GitHub 同步、Markdown预览功能、自带的 Agent 等。下面挑一些常用的来介绍：
 
