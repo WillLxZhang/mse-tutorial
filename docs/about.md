@@ -62,7 +62,7 @@ hide:
     <span>Felix</span>
   </a>
   <div class="maintainer-profile">
-    <img src="assets/images/maintainer-lynn.jpg" alt="Lynn" loading="lazy">
+    <img src="../assets/images/maintainer-lynn.jpg" alt="Lynn" loading="lazy">
     <span>Lynn</span>
   </div>
 </div>
