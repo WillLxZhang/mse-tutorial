@@ -56,6 +56,37 @@ hide:
 </div>
 ---
 
+
+### **交流 & 共建**
+<div class="article-box home-card" markdown="1">
+
+<div class="home-community" markdown="1">
+
+<div class="home-community__text" markdown="1">
+
+本站设立[留言](feedback.md)板块与 QQ 群，用于：
+
+- 交流网站内容，答疑解惑
+- 提出项目建设、改进意见
+
+**加群要求：** xx级-姓名-学号-（如非本院备注）<br>
+如非本校，请备注来意。
+
+**群号：** 1101864715
+
+</div>
+
+<div class="home-community__qr" markdown="1">
+
+[![MSE Tutorial 交流 QQ 群二维码](bb27e55410237f90958840d178601dd7.png)](bb27e55410237f90958840d178601dd7.png)
+
+</div>
+
+</div>
+
+</div>
+---
+
 ### **投稿方式**
 
 <div class="article-box home-card" markdown="1">
