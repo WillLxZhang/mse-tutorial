@@ -109,7 +109,8 @@
 
 <p>
   <a href="https://github.com/WillLxZhang" aria-label="WILL Z 的 GitHub 主页"><img src="docs/assets/images/maintainer-will-z.svg" alt="WILL Z" width="90" height="119"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/FelixtheFelinae" aria-label="Felix 的 GitHub 主页"><img src="docs/assets/images/maintainer-felix.svg" alt="Felix" width="90" height="119"></a>
+  <a href="https://github.com/FelixtheFelinae" aria-label="Felix 的 GitHub 主页"><img src="docs/assets/images/maintainer-felix.svg" alt="Felix" width="90" height="119"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="docs/assets/images/maintainer-lynn.svg" alt="Lynn" width="90" height="119">
 </p>
 
 
