@@ -78,7 +78,7 @@ hide:
 
 <div class="home-community__qr" markdown="1">
 
-[![MSE Tutorial 交流 QQ 群二维码](bb27e55410237f90958840d178601dd7.png)](bb27e55410237f90958840d178601dd7.png)
+[![MSE Tutorial 交流 QQ 群二维码](assets/images/qq-group-qr.png)](assets/images/qq-group-qr.png)
 
 </div>
 
