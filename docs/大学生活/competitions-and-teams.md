@@ -13,7 +13,6 @@ hide:
 - [HRT](topics/competitions/hrt.md)
 - [STAR](topics/competitions/star.md)
 - [VEX](topics/competitions/vex.md)
-- [ONE](topics/competitions/one.md)
 - [思飞](topics/competitions/sifei.md)
 - [ChinaMaker](topics/competitions/chinamaker.md)
 - [狼牙](topics/competitions/langya.md)

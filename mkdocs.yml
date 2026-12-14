@@ -5,6 +5,9 @@ site_url: "https://willlxzhang.github.io/mse-tutorial/"
 repo_url: "https://github.com/WillLxZhang/mse-tutorial"
 edit_uri: ""
 
+draft_docs: |
+  大学生活/topics/competitions/one.md
+
 theme:
   name: material
   language: zh
