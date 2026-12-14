@@ -16,3 +16,6 @@ docs/local-preview/
 .env
 .env.*
 !.env.example
+
+# macOS Finder
+.DS_Store
