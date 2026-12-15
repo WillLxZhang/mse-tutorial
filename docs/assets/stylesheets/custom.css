@@ -294,6 +294,10 @@ body {
   margin-left: 2em;
   margin-top: 1rem;
 }
+.md-typeset p.article-intro {
+  margin-top: 1.5em;
+  text-align: justify;
+}
 .md-typeset > .article-box + .article-box {
   margin-top: 0.64rem;
 }
@@ -554,6 +558,7 @@ body {
     position: relative;
     left: 10%;
   }
+  body:has(h1.personal-page-title) .md-typeset .article-intro,
   body:has(h1.personal-page-title) .md-typeset .article-box {
     box-sizing: border-box;
     width: 115%;
