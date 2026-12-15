@@ -46,7 +46,9 @@ nav:
       - NG：北大 PhD @集成: "baoyan/NG-pku-phd-integrated-circuits.md"
       - 小茗同学：清华 @清深: "baoyan/xiaoming-sigs.md"
       - LLL：上交 PhD @机动学院工业工程: "baoyan/lll-sjtu-phd-industrial-engineering.md"
-  - 考研: 考研/index.md
+  - 考研:
+      - 考研板块: 考研/index.md
+      - "超越：初试401 @本校机械": 考研/chaoyue-mechanical-401.md
   - 留学:
       - 留学板块: 留学/index.md
       - "Stvn_：新加坡国立大学 3+1+1 项目 MSc @ME/Robotics": 留学/stvn-nus-311.md
