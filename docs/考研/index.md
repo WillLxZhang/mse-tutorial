@@ -9,4 +9,4 @@ hide:
 
 ## 2020级（24 届） { .section-subtitle }
 
-- [超越：初试401 @本校机械](chaoyue-mechanical-401.md)
+- [超越：初试401 @ 华科机械](chaoyue-mechanical-401.md)
